@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oscar Night Outreach Settings</title>
+<link rel="stylesheet" href="styles.css">
+<main>
+  <h1>Oscar Night Outreach Settings</h1>
+  <form id="settings">
+    <label for="name">Your name</label>
+    <input id="name" autocomplete="name">
+    <label for="email">Your reply email</label>
+    <input id="email" type="email" autocomplete="email">
+    <p>Your details fill any gaps in the imported rows. Leave both blank if every row has its own sender.</p>
+    <label for="source">Businesses</label>
+    <p id="source-help">Paste one business per line, or paste a Google Sheets range with headers. Include <strong>Name of Business</strong> and, if available, <strong>Responsible Person</strong> and <strong>cc</strong>. You can also upload a CSV with those headers.</p>
+    <textarea id="source" rows="12" aria-describedby="source-help"></textarea>
+    <label for="file">Import CSV</label>
+    <input id="file" type="file" accept=".csv,text/csv">
+    <button type="submit">Save settings</button>
+    <p id="status" role="status"></p>
+  </form>
+</main>
+<script type="module" src="options.js"></script>
+</html>

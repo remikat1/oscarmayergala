@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Oscar Night Gala Outreach",
+  "version": "1.0.0",
+  "description": "Personalize and prefill restaurant donation requests for Oscar Night.",
+  "permissions": ["activeTab", "scripting", "storage", "clipboardWrite"],
+  "action": { "default_popup": "popup.html" },
+  "options_page": "options.html"
+}

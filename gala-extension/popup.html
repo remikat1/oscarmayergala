@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oscar Night Outreach</title>
+<link rel="stylesheet" href="styles.css">
+<main class="popup">
+  <header>
+    <h1>Oscar Night Outreach</h1>
+    <button id="settings" class="secondary" type="button">Settings</button>
+  </header>
+  <label for="business">Business</label>
+  <select id="business"><option value="">Choose a business</option></select>
+  <section id="preview" hidden>
+    <label for="message">Request preview</label>
+    <textarea id="message" rows="9" readonly></textarea>
+    <p id="sender"></p>
+    <button id="fill" type="button" disabled>Fill out request form</button>
+    <div class="copy">
+      <button data-copy="message" class="secondary" type="button" disabled>Copy message</button>
+      <button data-copy="subject" class="secondary" type="button" disabled>Copy subject</button>
+      <button data-copy="name" class="secondary" type="button" disabled>Copy name</button>
+      <button data-copy="email" class="secondary" type="button" disabled>Copy email</button>
+      <button data-copy="phone" class="secondary" type="button" disabled>Copy phone</button>
+    </div>
+  </section>
+  <p id="status" role="status"></p>
+</main>
+<script type="module" src="popup.js"></script>
+</html>
